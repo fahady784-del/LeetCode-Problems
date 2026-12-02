@@ -1,4 +1,4 @@
-//Move_Zeroes.cpp
+// Move_Zeroes_without_swapping.cpp
 
 #include<iostream>
 using namespace std;
